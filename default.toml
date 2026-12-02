@@ -252,6 +252,10 @@ repo = "tmux/tmux-builds"
 [tokei.remote.github]
 repo = "XAMPPRocky/tokei"
 
+[ty]
+[ty.remote.github]
+repo = "astral-sh/ty"
+
 [upx]
 [upx.remote.github]
 repo = "upx/upx"
